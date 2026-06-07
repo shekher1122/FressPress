@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshPress Laundry | Premium Laundry & Dry Cleaning Startup</title>
+  <meta name="description" content="Get premium laundry and dry-cleaning services at your doorstep. Fast pickup, professional care, and delivery within hours. Order online today!">
+  <meta name="keywords" content="laundry, dry cleaning, steam ironing, wash and fold, pickup laundry, express laundry, FreshPress">
+  <meta name="author" content="FreshPress Laundry">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/hero_laundry.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Loading Animation Overlay -->
+  <div id="loader" class="loader-container">
+    <div class="loader-content">
+      <div class="loader-logo">
+        <i class="fa-solid fa-wind loader-icon"></i>
+        <span>FreshPress</span>
+      </div>
+      <div class="loader-spinner-wrapper">
+        <div class="loader-spinner"></div>
+      </div>
+      <p class="loader-text">Preparing fresh garments...</p>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress-container">
+    <div id="scroll-progress-bar" class="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Sticky Header / Navigation -->
+  <header class="header">
+    <div class="container navbar-container">
+      <a href="#home" class="logo">
+        <i class="fa-solid fa-wind logo-icon"></i>
+        <span>Fresh<span>Press</span></span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#book-pickup" class="nav-link">Book Pickup</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Nav CTAs (Theme Toggle, Book Now, Mobile Menu Button) -->
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+        
+        <a href="#book-pickup" class="btn btn-primary btn-book-now">Book Now</a>
+        
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Navigation -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <ul class="mobile-nav-list">
+      <li><a href="#home" class="mobile-nav-link">Home</a></li>
+      <li><a href="#services" class="mobile-nav-link">Services</a></li>
+      <li><a href="#pricing" class="mobile-nav-link">Pricing</a></li>
+      <li><a href="#book-pickup" class="mobile-nav-link">Book Pickup</a></li>
+      <li><a href="#about" class="mobile-nav-link">About Us</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      <li><a href="#book-pickup" class="btn btn-primary btn-drawer-book">Book Now</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section" style="background-image: linear-gradient(rgba(10, 25, 47, 0.65), rgba(10, 25, 47, 0.75)), url('./assets/hero_laundry.png');">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge fade-in">
+            <i class="fa-solid fa-sparkles"></i> Premium Care Startup
+          </div>
+          <h1 class="hero-title">Premium Laundry & Dry Cleaning at Your Doorstep</h1>
+          <p class="hero-subtitle">Fast Pickup • Professional Care • Delivery Within Hours</p>
+          <div class="hero-buttons">
+            <a href="#book-pickup" class="btn btn-primary btn-large">Book Pickup</a>
+            <a href="#pricing" class="btn btn-secondary btn-large">View Pricing</a>
+          </div>
+          
+          <!-- Animated Statistics -->
+          <div class="hero-stats">
+            <div class="stat-card">
+              <span class="stat-number" data-target="5000">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Happy Customers</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number-text">Same Day</span>
+              <span class="stat-label">Delivery Service</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number-float" data-target="4.9">0.0</span><span class="stat-star">★</span>
+              <span class="stat-label">Customer Rating</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Offerings</span>
+          <h2 class="section-title">Professional Care Services</h2>
+          <div class="section-divider"></div>
+          <p class="section-desc">We handle everything from standard apparel to corporate uniforms and delicate fabrics with utmost perfection.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1: Steam Ironing -->
+          <div class="service-card glass-card">
+            <div class="service-icon-wrapper">
+              <i class="fa-solid fa-temperature-high service-icon"></i>
+            </div>
+            <h3 class="service-card-title">Steam Ironing</h3>
+            <p class="service-card-text">Crease-free premium steam press to give your attire a sharp, crisp, and fresh look.</p>
+            <a href="#book-pickup" class="service-link">Book Service <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- Service 2: Dry Cleaning -->
+          <div class="service-card glass-card">
+            <div class="service-icon-wrapper">
+              <i class="fa-solid fa-shirt service-icon"></i>
+            </div>
+            <h3 class="service-card-title">Premium Dry Cleaning</h3>
+            <p class="service-card-text">Special solvent-based processing for suits, silks, and woolens to preserve texture and color.</p>
+            <a href="#book-pickup" class="service-link">Book Service <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- Service 3: Wash & Fold -->
+          <div class="service-card glass-card">
+            <div class="service-icon-wrapper">
+              <i class="fa-solid fa-soap service-icon"></i>
+            </div>
+            <h3 class="service-card-title">Wash & Fold</h3>
+            <p class="service-card-text">Hygienic wash with premium detergents followed by careful folding. Ready to go straight to your wardrobe.</p>
+            <a href="#book-pickup" class="service-link">Book Service <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- Service 4: Express Delivery -->
+          <div class="service-card glass-card">
+            <div class="service-icon-wrapper">
+              <i class="fa-solid fa-truck-fast service-icon"></i>
+            </div>
+            <h3 class="service-card-title">Express Pickup & Delivery</h3>
+            <p class="service-card-text">Super quick turnaround time. Cleaned, ironed, and delivered back to you in under 6-8 hours.</p>
+            <a href="#book-pickup" class="service-link">Book Service <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- Service 5: Corporate Laundry -->
+          <div class="service-card glass-card">
+            <div class="service-icon-wrapper">
+              <i class="fa-solid fa-briefcase service-icon"></i>
+            </div>
+            <h3 class="service-card-title">Corporate Laundry</h3>
+            <p class="service-card-text">Tailored uniform and linen cleaning solutions for hotels, corporate houses, salons, and offices.</p>
+            <a href="#book-pickup" class="service-link">Book Service <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+
+          <!-- Service 6: Delicate Care -->
+          <div class="service-card glass-card">
+            <div class="service-icon-wrapper">
+              <i class="fa-solid fa-hand-holding-heart service-icon"></i>
+            </div>
+            <h3 class="service-card-title">Delicate Garment Care</h3>
+            <p class="service-card-text">Ultra-gentle washing techniques for embroidered sarees, wedding outfits, laces, and sensitive fabrics.</p>
+            <a href="#book-pickup" class="service-link">Book Service <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works-section section bg-light-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Convenient & Quick</span>
+          <h2 class="section-title">How FreshPress Works</h2>
+          <div class="section-divider"></div>
+          <p class="section-desc">Experience laundry day without lifting a finger. Your clean clothes are just 4 simple steps away.</p>
+        </div>
+
+        <div class="steps-timeline">
+          <!-- Step 1 -->
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <div class="step-icon-container">
+              <i class="fa-regular fa-calendar-check step-icon"></i>
+            </div>
+            <h3 class="step-title">Schedule Pickup</h3>
+            <p class="step-text">Choose your convenient pickup date, time, and address online in seconds.</p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <div class="step-icon-container">
+              <i class="fa-solid fa-truck-pickup step-icon"></i>
+            </div>
+            <h3 class="step-title">We Collect</h3>
+            <p class="step-text">Our delivery rider arrives at your doorstep to securely package and collect your garments.</p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <div class="step-icon-container">
+              <i class="fa-solid fa-arrows-spin step-icon"></i>
+            </div>
+            <h3 class="step-title">Professional Cleaning</h3>
+            <p class="step-text">Your clothes are inspected, cleaned, steam pressed, and packed under expert care.</p>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="step-card">
+            <div class="step-num">04</div>
+            <div class="step-icon-container">
+              <i class="fa-solid fa-hand-holding-hand step-icon"></i>
+            </div>
+            <h3 class="step-title">Delivery to Door</h3>
+            <p class="step-text">Perfect garments are safely delivered back to your doorstep within your chosen slot.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing-section section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Affordable Rates</span>
+          <h2 class="section-title">Simple, Transparent Pricing</h2>
+          <div class="section-divider"></div>
+          <p class="section-desc">Premium dry cleaning and laundry service shouldn't break the bank. Here's our flat-rate price chart.</p>
+        </div>
+
+        <div class="pricing-layout">
+          <!-- Left Panel: Table -->
+          <div class="pricing-table-container glass-card">
+            <table class="pricing-table">
+              <thead>
+                <tr>
+                  <th>Garment Item</th>
+                  <th>Rate Per Unit</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><i class="fa-solid fa-shirt garment-icon"></i> Shirt</td>
+                  <td>₹16</td>
+                </tr>
+                <tr>
+                  <td><i class="fa-solid fa-user garment-icon"></i> Pant</td>
+                  <td>₹16</td>
+                </tr>
+                <tr>
+                  <td><i class="fa-solid fa-tshirt-alt garment-icon"></i> T-Shirt</td>
+                  <td>₹15</td>
+                </tr>
+                <tr>
+                  <td><i class="fa-solid fa-vest garment-icon"></i> Kurta</td>
+                  <td>₹25</td>
+                </tr>
+                <tr>
+                  <td><i class="fa-solid fa-scroll garment-icon"></i> Saree</td>
+                  <td>₹70</td>
+                </tr>
+                <tr>
+                  <td><i class="fa-solid fa-user-tie garment-icon"></i> Coat Pant</td>
+                  <td>₹100</td>
+                </tr>
+                <tr>
+                  <td><i class="fa-solid fa-user-shield garment-icon"></i> Blazer</td>
+                  <td>₹80</td>
+                </tr>
+                <tr>
+                  <td><i class="fa-solid fa-person-shelter garment-icon"></i> Jacket</td>
+                  <td>₹90</td>
+                </tr>
+                <tr>
+                  <td><i class="fa-solid fa-mattress-pillow garment-icon"></i> Bedsheet</td>
+                  <td>₹50</td>
+                </tr>
+                <tr>
+                  <td><i class="fa-solid fa-rug garment-icon"></i> Blanket</td>
+                  <td>₹150</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Right Panel: Promotion & Subscription Info -->
+          <div class="pricing-info-card glass-card">
+            <div class="info-badge"><i class="fa-solid fa-tags"></i> Special Offers</div>
+            <h3 class="info-title">Bulk Orders & Monthly Subscriptions</h3>
+            <p class="info-text">Looking to save more? Our subscriptions are perfect for families, working professionals, and businesses who seek regular cleaning routines.</p>
+            
+            <div class="info-points">
+              <div class="info-point">
+                <i class="fa-solid fa-circle-check info-icon"></i>
+                <div>
+                  <h4>15% Off Bulk Orders</h4>
+                  <p>Get instant 15% discount on orders exceeding 30+ clothes.</p>
+                </div>
+              </div>
+              <div class="info-point">
+                <i class="fa-solid fa-circle-check info-icon"></i>
+                <div>
+                  <h4>Monthly Subscription Packs</h4>
+                  <p>Subscribe to regular pickup intervals (weekly) and enjoy zero delivery charges.</p>
+                </div>
+              </div>
+              <div class="info-point">
+                <i class="fa-solid fa-circle-check info-icon"></i>
+                <div>
+                  <h4>Corporate Accounts</h4>
+                  <p>Dedicated account managers, priority operations, and custom billing options.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="pricing-banner-note">
+              <i class="fa-solid fa-circle-info banner-note-icon"></i>
+              <span>Bulk orders and monthly subscriptions receive special discounts. Get in touch with our team for curated plans!</span>
+            </div>
+            
+            <a href="#book-pickup" class="btn btn-primary pricing-book-btn">Estimate & Book Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="book-pickup" class="booking-section section bg-light-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Order Placement</span>
+          <h2 class="section-title">Schedule Your Pickup</h2>
+          <div class="section-divider"></div>
+          <p class="section-desc">Select quantities, choose times, and checkout. Our system computes pricing automatically.</p>
+        </div>
+
+        <form id="booking-form" class="booking-form-wrapper">
+          
+          <!-- Form Left Column: Fields -->
+          <div class="form-fields-container glass-card">
+            
+            <!-- Step Group 1: Customer Details -->
+            <div class="form-step-group">
+              <h3 class="form-group-title"><i class="fa-regular fa-user group-header-icon"></i> Customer Details</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="full-name">Full Name <span class="required">*</span></label>
+                  <input type="text" id="full-name" name="fullName" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                  <label for="mobile-number">Mobile Number <span class="required">*</span></label>
+                  <input type="tel" id="mobile-number" name="mobileNumber" placeholder="9876543210" pattern="[0-9]{10}" title="Please enter a valid 10-digit mobile number" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email-address">Email Address <span class="required">*</span></label>
+                <input type="email" id="email-address" name="emailAddress" placeholder="john.doe@example.com" required>
+              </div>
+            </div>
+
+            <!-- Step Group 2: Pickup details -->
+            <div class="form-step-group">
+              <h3 class="form-group-title"><i class="fa-solid fa-map-location-dot group-header-icon"></i> Address & Scheduling</h3>
+              <div class="form-group">
+                <label for="pickup-address">Pickup Address <span class="required">*</span></label>
+                <textarea id="pickup-address" name="pickupAddress" rows="2" placeholder="Street Address, Apartment, Suite, Landmark" required></textarea>
+              </div>
+              <div class="form-group">
+                <label for="delivery-address">Delivery Address <span class="required">*</span></label>
+                <div class="checkbox-wrapper">
+                  <input type="checkbox" id="same-as-pickup" name="sameAsPickup" checked>
+                  <label for="same-as-pickup">Same as Pickup Address</label>
+                </div>
+                <textarea id="delivery-address" name="deliveryAddress" rows="2" placeholder="Street Address, Apartment, Suite, Landmark" style="display: none;"></textarea>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="pickup-date">Pickup Date <span class="required">*</span></label>
+                  <input type="date" id="pickup-date" name="pickupDate" required>
+                </div>
+                <div class="form-group">
+                  <label for="pickup-time">Pickup Time Slot <span class="required">*</span></label>
+                  <select id="pickup-time" name="pickupTime" required>
+                    <option value="" disabled selected>Select a slot</option>
+                    <option value="08:00 AM - 11:00 AM">08:00 AM - 11:00 AM (Early Bird)</option>
+                    <option value="11:00 AM - 02:00 PM">11:00 AM - 02:00 PM (Midday)</option>
+                    <option value="02:00 PM - 05:00 PM">02:00 PM - 05:00 PM (Afternoon)</option>
+                    <option value="05:00 PM - 08:00 PM">05:00 PM - 08:00 PM (Evening Care)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step Group 3: Order Details -->
+            <div class="form-step-group">
+              <h3 class="form-group-title"><i class="fa-solid fa-clipboard-list group-header-icon"></i> Order Details (Select Quantities)</h3>
+              <p class="order-instruction-text">Update item quantities below to see your real-time total in the summary panel.</p>
+              
+              <div class="qty-grid">
+                <!-- Shirt -->
+                <div class="qty-item-card" data-price="16">
+                  <div class="qty-info">
+                    <span class="qty-item-name">Shirt</span>
+                    <span class="qty-item-price">₹16 / unit</span>
+                  </div>
+                  <div class="qty-controls">
+                    <button type="button" class="qty-btn btn-minus" aria-label="Decrease Shirt Quantity"><i class="fa-solid fa-minus"></i></button>
+                    <input type="number" id="qty-shirt" class="qty-input" name="qty_shirt" min="0" value="0">
+                    <button type="button" class="qty-btn btn-plus" aria-label="Increase Shirt Quantity"><i class="fa-solid fa-plus"></i></button>
+                  </div>
+                </div>
+
+                <!-- Pant -->
+                <div class="qty-item-card" data-price="16">
+                  <div class="qty-info">
+                    <span class="qty-item-name">Pant</span>
+                    <span class="qty-item-price">₹16 / unit</span>
+                  </div>
+                  <div class="qty-controls">
+                    <button type="button" class="qty-btn btn-minus" aria-label="Decrease Pant Quantity"><i class="fa-solid fa-minus"></i></button>
+                    <input type="number" id="qty-pant" class="qty-input" name="qty_pant" min="0" value="0">
+                    <button type="button" class="qty-btn btn-plus" aria-label="Increase Pant Quantity"><i class="fa-solid fa-plus"></i></button>
+                  </div>
+                </div>
+
+                <!-- T-Shirt -->
+                <div class="qty-item-card" data-price="15">
+                  <div class="qty-info">
+                    <span class="qty-item-name">T-Shirt</span>
+                    <span class="qty-item-price">₹15 / unit</span>
+                  </div>
+                  <div class="qty-controls">
+                    <button type="button" class="qty-btn btn-minus" aria-label="Decrease T-Shirt Quantity"><i class="fa-solid fa-minus"></i></button>
+                    <input type="number" id="qty-tshirt" class="qty-input" name="qty_tshirt" min="0" value="0">
+                    <button type="button" class="qty-btn btn-plus" aria-label="Increase T-Shirt Quantity"><i class="fa-solid fa-plus"></i></button>
+                  </div>
+                </div>
+
+                <!-- Kurta -->
+                <div class="qty-item-card" data-price="25">
+                  <div class="qty-info">
+                    <span class="qty-item-name">Kurta</span>
+                    <span class="qty-item-price">₹25 / unit</span>
+                  </div>
+                  <div class="qty-controls">
+                    <button type="button" class="qty-btn btn-minus" aria-label="Decrease Kurta Quantity"><i class="fa-solid fa-minus"></i></button>
+                    <input type="number" id="qty-kurta" class="qty-input" name="qty_kurta" min="0" value="0">
+                    <button type="button" class="qty-btn btn-plus" aria-label="Increase Kurta Quantity"><i class="fa-solid fa-plus"></i></button>
+                  </div>
+                </div>
+
+                <!-- Saree -->
+                <div class="qty-item-card" data-price="70">
+                  <div class="qty-info">
+                    <span class="qty-item-name">Saree</span>
+                    <span class="qty-item-price">₹70 / unit</span>
+                  </div>
+                  <div class="qty-controls">
+                    <button type="button" class="qty-btn btn-minus" aria-label="Decrease Saree Quantity"><i class="fa-solid fa-minus"></i></button>
+                    <input type="number" id="qty-saree" class="qty-input" name="qty_saree" min="0" value="0">
+                    <button type="button" class="qty-btn btn-plus" aria-label="Increase Saree Quantity"><i class="fa-solid fa-plus"></i></button>
+                  </div>
+                </div>
+
+                <!-- Coat Pant -->
+                <div class="qty-item-card" data-price="100">
+                  <div class="qty-info">
+                    <span class="qty-item-name">Coat Pant</span>
+                    <span class="qty-item-price">₹100 / unit</span>
+                  </div>
+                  <div class="qty-controls">
+                    <button type="button" class="qty-btn btn-minus" aria-label="Decrease Coat Pant Quantity"><i class="fa-solid fa-minus"></i></button>
+                    <input type="number" id="qty-coatpant" class="qty-input" name="qty_coatpant" min="0" value="0">
+                    <button type="button" class="qty-btn btn-plus" aria-label="Increase Coat Pant Quantity"><i class="fa-solid fa-plus"></i></button>
+                  </div>
+                </div>
+
+                <!-- Blazer -->
+                <div class="qty-item-card" data-price="80">
+                  <div class="qty-info">
+                    <span class="qty-item-name">Blazer</span>
+                    <span class="qty-item-price">₹80 / unit</span>
+                  </div>
+                  <div class="qty-controls">
+                    <button type="button" class="qty-btn btn-minus" aria-label="Decrease Blazer Quantity"><i class="fa-solid fa-minus"></i></button>
+                    <input type="number" id="qty-blazer" class="qty-input" name="qty_blazer" min="0" value="0">
+                    <button type="button" class="qty-btn btn-plus" aria-label="Increase Blazer Quantity"><i class="fa-solid fa-plus"></i></button>
+                  </div>
+                </div>
+
+                <!-- Jacket -->
+                <div class="qty-item-card" data-price="90">
+                  <div class="qty-info">
+                    <span class="qty-item-name">Jacket</span>
+                    <span class="qty-item-price">₹90 / unit</span>
+                  </div>
+                  <div class="qty-controls">
+                    <button type="button" class="qty-btn btn-minus" aria-label="Decrease Jacket Quantity"><i class="fa-solid fa-minus"></i></button>
+                    <input type="number" id="qty-jacket" class="qty-input" name="qty_jacket" min="0" value="0">
+                    <button type="button" class="qty-btn btn-plus" aria-label="Increase Jacket Quantity"><i class="fa-solid fa-plus"></i></button>
+                  </div>
+                </div>
+
+                <!-- Bedsheet -->
+                <div class="qty-item-card" data-price="50">
+                  <div class="qty-info">
+                    <span class="qty-item-name">Bedsheet</span>
+                    <span class="qty-item-price">₹50 / unit</span>
+                  </div>
+                  <div class="qty-controls">
+                    <button type="button" class="qty-btn btn-minus" aria-label="Decrease Bedsheet Quantity"><i class="fa-solid fa-minus"></i></button>
+                    <input type="number" id="qty-bedsheet" class="qty-input" name="qty_bedsheet" min="0" value="0">
+                    <button type="button" class="qty-btn btn-plus" aria-label="Increase Bedsheet Quantity"><i class="fa-solid fa-plus"></i></button>
+                  </div>
+                </div>
+
+                <!-- Blanket -->
+                <div class="qty-item-card" data-price="150">
+                  <div class="qty-info">
+                    <span class="qty-item-name">Blanket</span>
+                    <span class="qty-item-price">₹150 / unit</span>
+                  </div>
+                  <div class="qty-controls">
+                    <button type="button" class="qty-btn btn-minus" aria-label="Decrease Blanket Quantity"><i class="fa-solid fa-minus"></i></button>
+                    <input type="number" id="qty-blanket" class="qty-input" name="qty_blanket" min="0" value="0">
+                    <button type="button" class="qty-btn btn-plus" aria-label="Increase Blanket Quantity"><i class="fa-solid fa-plus"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step Group 4: Payment Section -->
+            <div class="form-step-group">
+              <h3 class="form-group-title"><i class="fa-solid fa-shield-halved group-header-icon"></i> Select Payment Method</h3>
+              <div class="payment-grid">
+                <label class="payment-card-label">
+                  <input type="radio" name="paymentMethod" value="COD" checked>
+                  <div class="payment-card-content">
+                    <i class="fa-solid fa-hand-holding-dollar payment-card-icon"></i>
+                    <span>Cash on Delivery</span>
+                  </div>
+                </label>
+                <label class="payment-card-label">
+                  <input type="radio" name="paymentMethod" value="UPI">
+                  <div class="payment-card-content">
+                    <i class="fa-solid fa-mobile-screen-button payment-card-icon"></i>
+                    <span>UPI Payment</span>
+                  </div>
+                </label>
+                <label class="payment-card-label">
+                  <input type="radio" name="paymentMethod" value="CARD">
+                  <div class="payment-card-content">
+                    <i class="fa-solid fa-credit-card payment-card-icon"></i>
+                    <span>Credit/Debit Card</span>
+                  </div>
+                </label>
+                <label class="payment-card-label">
+                  <input type="radio" name="paymentMethod" value="NETBANK">
+                  <div class="payment-card-content">
+                    <i class="fa-solid fa-building-columns payment-card-icon"></i>
+                    <span>Net Banking</span>
+                  </div>
+                </label>
+              </div>
+              
+              <!-- Secure badge -->
+              <div class="payment-secure-badge">
+                <i class="fa-solid fa-circle-check secure-icon"></i>
+                <span>Secure 256-bit SSL encrypted connection. Your transactions are safe.</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Form Right Column: Live Summary (Sticky) -->
+          <div class="summary-container-wrapper">
+            <div class="summary-card glass-card sticky-summary">
+              <h3 class="summary-title"><i class="fa-solid fa-receipt"></i> Live Order Summary</h3>
+              <div class="summary-divider"></div>
+              
+              <!-- Items Breakdown -->
+              <div id="summary-items-list" class="summary-items-list">
+                <p class="empty-summary-text">No garments selected yet. Start increasing counts to see dynamic details.</p>
+              </div>
+
+              <div class="summary-divider"></div>
+              
+              <!-- Calculations -->
+              <div class="summary-calculation-rows">
+                <div class="calc-row">
+                  <span>Subtotal</span>
+                  <span id="summary-subtotal">₹0</span>
+                </div>
+                <div class="calc-row">
+                  <span>Service Fee / Delivery</span>
+                  <span id="summary-delivery">₹0</span>
+                </div>
+                <div class="calc-row discount-row" style="display: none;">
+                  <span>Promo Discount (Bulk)</span>
+                  <span id="summary-discount">-₹0</span>
+                </div>
+                <div class="calc-row total-row">
+                  <span>Total Payable</span>
+                  <span id="summary-total">₹0</span>
+                </div>
+              </div>
+
+              <!-- Submit button -->
+              <button type="submit" class="btn btn-primary btn-block btn-booking-submit">
+                <i class="fa-solid fa-calendar-check"></i> Request Courier Pickup
+              </button>
+
+              <div class="trust-icons">
+                <div class="trust-item"><i class="fa-solid fa-clock-rotate-left"></i> On-Time Delivery</div>
+                <div class="trust-item"><i class="fa-solid fa-medal"></i> Quality Cleaned</div>
+              </div>
+            </div>
+          </div>
+
+        </form>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us-section section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Strengths</span>
+          <h2 class="section-title">Why FreshPress?</h2>
+          <div class="section-divider"></div>
+          <p class="section-desc">We combine technological efficiency with high-quality chemical processing to deliver unmatched cleaning standards.</p>
+        </div>
+
+        <div class="why-us-grid">
+          <!-- Card 1: Same Day Delivery -->
+          <div class="why-card glass-card">
+            <div class="why-icon-wrapper">
+              <i class="fa-solid fa-circle-check why-icon"></i>
+            </div>
+            <h3 class="why-title">Same Day Delivery</h3>
+            <p class="why-text">Have a business meeting tomorrow? Get clean clothes within hours with our express service tier.</p>
+          </div>
+
+          <!-- Card 2: Affordable Pricing -->
+          <div class="why-card glass-card">
+            <div class="why-icon-wrapper">
+              <i class="fa-solid fa-indian-rupee-sign why-icon"></i>
+            </div>
+            <h3 class="why-title">Affordable Pricing</h3>
+            <p class="why-text">Competitive individual rates and subscription packages. Premium laundry is now local and accessible.</p>
+          </div>
+
+          <!-- Card 3: Trained Professionals -->
+          <div class="why-card glass-card">
+            <div class="why-icon-wrapper">
+              <i class="fa-solid fa-user-gear why-icon"></i>
+            </div>
+            <h3 class="why-title">Trained Professionals</h3>
+            <p class="why-text">Our technicians are certified fabric experts who treat silks, leathers, and woolens with the correct procedures.</p>
+          </div>
+
+          <!-- Card 4: Eco-Friendly Cleaning -->
+          <div class="why-card glass-card">
+            <div class="why-icon-wrapper">
+              <i class="fa-solid fa-leaf why-icon"></i>
+            </div>
+            <h3 class="why-title">Eco-Friendly Cleaning</h3>
+            <p class="why-text">We use soft detergents and eco-safe solvents that care for your skin and preserve Earth's water bodies.</p>
+          </div>
+
+          <!-- Card 5: Live Order Tracking -->
+          <div class="why-card glass-card">
+            <div class="why-icon-wrapper">
+              <i class="fa-solid fa-location-crosshairs why-icon"></i>
+            </div>
+            <h3 class="why-title">Live Order Tracking</h3>
+            <p class="why-text">Stay updated from pickup, fabric sorting, washing, drying, ironing, to final dispatch with live status updates.</p>
+          </div>
+
+          <!-- Card 6: 24/7 Support -->
+          <div class="why-card glass-card">
+            <div class="why-icon-wrapper">
+              <i class="fa-solid fa-headset why-icon"></i>
+            </div>
+            <h3 class="why-title">24×7 Customer Support</h3>
+            <p class="why-text">Have a special note or instruction? Reach our customer desk anytime via web, WhatsApp, or phone.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section section bg-light-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Reviews</span>
+          <h2 class="section-title">What Our Customers Say</h2>
+          <div class="section-divider"></div>
+          <p class="section-desc">Read honest feedbacks left by our daily customers, homeowners, and premium business owners.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Excellent service and very fast delivery. My clothes always come back perfectly ironed. The pickup guy was very polite too!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar avatar-blue">RD</div>
+              <div class="author-info">
+                <h4 class="author-name">Rahul Dev</h4>
+                <p class="author-role">Corporate Professional</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"FreshPress dry cleaning saved my embroidered saree! They returned it in custom premium packaging, smelling fresh and looking brand new."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar avatar-navy">PS</div>
+              <div class="author-info">
+                <h4 class="author-name">Priya Sharma</h4>
+                <p class="author-role">Homeowner</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+            </div>
+            <p class="testimonial-text">"Using their weekly wash & fold subscription. Extremely satisfied with their quality, consistency, and reasonable price point. Highly recommended!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar avatar-light">AK</div>
+              <div class="author-info">
+                <h4 class="author-name">Amit Kumar</h4>
+                <p class="author-role">Entrepreneur</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Got Questions?</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <div class="section-divider"></div>
+          <p class="section-desc">Everything you need to know about our services, timeslots, handling procedures, and bulk requests.</p>
+        </div>
+
+        <div class="faq-accordion-wrapper">
+          <!-- FAQ 1 -->
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>How quickly do you deliver?</span>
+              <i class="fa-solid fa-chevron-down faq-arrow"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Under our standard delivery service, we return clothes within 24 to 48 hours. If you select our express pickup/delivery tier, garments are returned clean and crisp in 6 to 8 hours.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Do you provide same-day service?</span>
+              <i class="fa-solid fa-chevron-down faq-arrow"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Yes, same-day delivery service is available under our Express Tier. When booking, select the express option or speak with your rider at the time of pickup to speed up the process.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>What payment methods are accepted?</span>
+              <i class="fa-solid fa-chevron-down faq-arrow"></i>
+            </button>
+            <div class="faq-answer">
+              <p>We accept Cash on Delivery (COD), UPI (Google Pay, PhonePe, Paytm), Credit & Debit cards, and Net Banking options. You can pay online while booking or on-site when your delivery rider arrives.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>How does pickup work?</span>
+              <i class="fa-solid fa-chevron-down faq-arrow"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Once you schedule a time, our trained pickup rider arrives at your doorstep with a reusable FreshPress bag. They count the items, confirm the details with you, and transport them safely to our cleaning hubs.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Is there a minimum order value?</span>
+              <i class="fa-solid fa-chevron-down faq-arrow"></i>
+            </button>
+            <div class="faq-answer">
+              <p>No, there is no minimum order value. However, orders below ₹150 incur a nominal delivery/pickup charge of ₹50 to cover transport logistics.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section section bg-light-section">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Left Col: Text -->
+          <div class="about-content">
+            <span class="section-tag">About FreshPress</span>
+            <h2 class="about-title">Revolutionizing Fabric Care in the Modern Era</h2>
+            <div class="section-divider" style="margin-left: 0;"></div>
+            <p class="about-text">FreshPress Laundry was founded with a clear vision: to redefine the laundry industry by providing premium laundry care that is clean, eco-friendly, fast, and digitally accessible. We understand that your clothes are an extension of your personality, and we treat each garment with surgical precision.</p>
+            <p class="about-text">With state-of-the-art washing technology, bio-degradable solvents, and a fleet of on-demand logistics partners, we bridge the gap between heavy professional dry-cleaning and your busy daily schedule.</p>
+            
+            <div class="about-badges-grid">
+              <div class="about-badge-item">
+                <i class="fa-solid fa-droplet about-badge-icon"></i>
+                <div>
+                  <h5>Soft-Water Process</h5>
+                  <p>100% pure filtered water to maintain fabric integrity.</p>
+                </div>
+              </div>
+              <div class="about-badge-item">
+                <i class="fa-solid fa-shield-halved about-badge-icon"></i>
+                <div>
+                  <h5>Damage Insurance</h5>
+                  <p>In the rare event of damage, your garments are fully insured.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Col: Interactive Visual Mockup -->
+          <div class="about-visual glass-card">
+            <div class="visual-header">
+              <i class="fa-solid fa-sparkles text-accent"></i>
+              <span>Our Cleaning Commitment</span>
+            </div>
+            
+            <div class="timeline-visual">
+              <div class="t-item">
+                <div class="t-bullet"><i class="fa-solid fa-shield-heart"></i></div>
+                <div class="t-desc">
+                  <h5>Fabric Sorting</h5>
+                  <p>Clothes are separated based on colors, materials, and washing instructions.</p>
+                </div>
+              </div>
+              <div class="t-item">
+                <div class="t-bullet"><i class="fa-solid fa-biohazard"></i></div>
+                <div class="t-desc">
+                  <h5>Stain Pre-treatment</h5>
+                  <p>Tough stains are spotted and treated manually before washing cycles.</p>
+                </div>
+              </div>
+              <div class="t-item">
+                <div class="t-bullet"><i class="fa-solid fa-wind"></i></div>
+                <div class="t-desc">
+                  <h5>Quality Check</h5>
+                  <p>After pressing, each garment goes through double inspection for defects.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">We are Here to Assist</h2>
+          <div class="section-divider"></div>
+          <p class="section-desc">Reach out with queries, bulk pricing quotes, custom requests, or general customer support issues.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Info -->
+          <div class="contact-info-panel glass-card">
+            <h3 class="info-panel-title">Contact Information</h3>
+            <p class="info-panel-subtitle">Reach out via any of these channels, or fill the contact form.</p>
+            
+            <div class="contact-methods">
+              <!-- Method 1 -->
+              <div class="contact-method-item">
+                <div class="cm-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="cm-details">
+                  <h5>Business Address</h5>
+                  <p>12, Ground Floor, Ocean Crest Block, Sector 4, HSR Layout, Bengaluru, Karnataka 560102</p>
+                </div>
+              </div>
+
+              <!-- Method 2 -->
+              <div class="contact-method-item">
+                <div class="cm-icon"><i class="fa-solid fa-phone"></i></div>
+                <div class="cm-details">
+                  <h5>Phone Number</h5>
+                  <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+                </div>
+              </div>
+
+              <!-- Method 3 -->
+              <div class="contact-method-item">
+                <div class="cm-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                <div class="cm-details">
+                  <h5>WhatsApp Support</h5>
+                  <p><a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">+91 98765 43210</a></p>
+                </div>
+              </div>
+
+              <!-- Method 4 -->
+              <div class="contact-method-item">
+                <div class="cm-icon"><i class="fa-regular fa-envelope"></i></div>
+                <div class="cm-details">
+                  <h5>Email Address</h5>
+                  <p><a href="mailto:support@freshpresslaundry.com">support@freshpresslaundry.com</a></p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Styled Map Box Placeholder -->
+            <div class="map-container">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m12!1m3!1d3888.7505374668727!2d77.6353934!3d12.9237199!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1482f50d99ad%3A0xb249339e80ad4ec6!2sHSR%20Layout%2C%20Bengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1683456789123!5m2!1sen!2sin" 
+                width="100%" 
+                height="100%" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"
+                title="FreshPress Laundry Location Map"
+              ></iframe>
+            </div>
+          </div>
+
+          <!-- Right: Direct Message Form -->
+          <div class="contact-form-panel glass-card">
+            <h3 class="form-panel-title">Send Us a Message</h3>
+            <form id="contact-form" class="contact-form">
+              <div class="form-group">
+                <label for="contact-name">Your Name</label>
+                <input type="text" id="contact-name" name="name" placeholder="Alex Morgan" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" name="email" placeholder="alex.m@gmail.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <input type="text" id="contact-subject" name="subject" placeholder="Bulk/Corporate Inquiry" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                <i class="fa-solid fa-paper-plane"></i> Send Inquiry
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      
+      <!-- Col 1: Logo & Tagline -->
+      <div class="footer-brand">
+        <a href="#home" class="logo footer-logo">
+          <i class="fa-solid fa-wind logo-icon"></i>
+          <span>Fresh<span>Press</span></span>
+        </a>
+        <p class="brand-desc">Premium pickup and delivery dry-cleaning startup caring for your everyday garments and premium fabrics.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <!-- Col 2: Quick Links -->
+      <div class="footer-links">
+        <h4 class="footer-title">Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Our Services -->
+      <div class="footer-links">
+        <h4 class="footer-title">Services</h4>
+        <ul>
+          <li><a href="#services">Steam Ironing</a></li>
+          <li><a href="#services">Dry Cleaning</a></li>
+          <li><a href="#services">Wash & Fold</a></li>
+          <li><a href="#services">Express Delivery</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Operations -->
+      <div class="footer-links">
+        <h4 class="footer-title">Contact & Help</h4>
+        <ul>
+          <li><a href="mailto:support@freshpresslaundry.com">support@freshpresslaundry.com</a></li>
+          <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><span class="footer-hours">Daily: 8:00 AM - 8:00 PM</span></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom Copyright -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p class="copyright-text">&copy; 2026 FreshPress Laundry. All rights reserved.</p>
+        <div class="legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Booking Confirmation Overlay Modal -->
+  <div id="confirmation-modal" class="modal-overlay">
+    <div class="modal-card glass-card">
+      <button class="modal-close-btn" id="close-modal-btn" aria-label="Close Confirmation Modal">&times;</button>
+      
+      <div class="modal-header">
+        <div class="modal-success-check">
+          <i class="fa-solid fa-circle-check"></i>
+        </div>
+        <h3 class="modal-title">Pickup Request Confirmed!</h3>
+        <p class="modal-subtitle">Your dry-cleaning and laundry booking is successfully received.</p>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-receipt-box">
+          <div class="receipt-row">
+            <span class="r-label">Booking Reference</span>
+            <span id="modal-receipt-id" class="r-value highlight">FP-827364-IN</span>
+          </div>
+          <div class="receipt-row">
+            <span class="r-label">Customer Name</span>
+            <span id="modal-receipt-name" class="r-value">John Doe</span>
+          </div>
+          <div class="receipt-row">
+            <span class="r-label">Date & Time Slot</span>
+            <span id="modal-receipt-slot" class="r-value">12th Jun 2026 | 02:00 PM - 05:00 PM</span>
+          </div>
+          <div class="receipt-row">
+            <span class="r-label">Total Payable Amount</span>
+            <span id="modal-receipt-total" class="r-value highlight">₹410</span>
+          </div>
+          <div class="receipt-row">
+            <span class="r-label">Payment Mode</span>
+            <span id="modal-receipt-payment" class="r-value">Cash on Delivery</span>
+          </div>
+        </div>
+
+        <div class="modal-next-steps">
+          <h4><i class="fa-solid fa-circle-info"></i> What happens next?</h4>
+          <ol>
+            <li>We have sent a live confirmation link on your mobile and email address.</li>
+            <li>A FreshPress rider will contact you 30 minutes before your scheduled pickup slot.</li>
+            <li>Please keep your items separated or bagged ready for the rider.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary btn-block" id="modal-ok-btn">Great, Thank you!</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Utilities (WhatsApp & Back-to-Top) -->
+  <div class="floating-utilities">
+    <!-- Back-to-top Button -->
+    <button id="back-to-top-btn" class="utility-btn back-to-top-btn" aria-label="Back to Top">
+      <i class="fa-solid fa-chevron-up"></i>
+    </button>
+    
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919876543210?text=Hi%20FreshPress%20Laundry!%20I'd%20like%20to%20know%20more%20about%20your%20laundry%20and%20pickup%20services." 
+       class="utility-btn whatsapp-btn" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       aria-label="Contact support on WhatsApp"
+    >
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- JS Implementation -->
+  <script src="index.js"></script>
+</body>
+</html>
